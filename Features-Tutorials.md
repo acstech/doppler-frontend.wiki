@@ -29,17 +29,16 @@ Clicking on the settings icon in the top left corner of the page opens a sidebar
 
 ## Map
 
-- The map itself displays geographic data received either in real time or in the past. Data points that are plotted close to each other will update their color to indicate the 
--
--
+The map itself displays geographic data received either in real time or in the past. Data points that are plotted close to each other will update their color to indicate the amount of activity. The legend on the bottom right corner of the page indicates how many events will correspond to a specific location coloration. 
 
 ## Live
 
-- 
+- When the Heatmap webpage first loads, the client is directed to a live representation of the Heatmap with all corresponding client events selected. Clicking the "Live" button in the upper-right corner of the page will bring the user back to the live display if selected. The button is red when live, blue when not live.  
 -
 -
 
 ## Historical
 
--
--
+- By clicking the clock icon in the upper-right hand corner of the scree, the user will be able to see data points on the Heatmap from the past. Live data may still be received by the Heatmap, but it will not begin to display it until Live mode is entered again. 
+- At the bottom of the page, there are two date selection widgets. The date widget on the left selects the first date to display data from, the date widget on the right selects the date to stop displaying data from. 
+If the same date is selected in both widgets, historical playback will occur for just that day. If there is a range of days within the two dates selected, playback will occur for each day in the range selected. The user must click "Submit" to begin playing back data. 
