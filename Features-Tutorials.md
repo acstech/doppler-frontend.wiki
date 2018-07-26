@@ -1,4 +1,4 @@
-# How to use the Heatmap web interface
+# How To Use The Heatmap Web Interface
 
 Once you have all the necessary services for Doppler-Heatmap up and running, you might be wondering what all you can do with it from a user perspective. Here is a guide to some of the features you can play with on the webpage. 
 
