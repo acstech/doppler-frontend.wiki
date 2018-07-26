@@ -1,5 +1,7 @@
 # How To Use The Heatmap Web Interface
 
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/map.png)
+
 Once you have all the necessary services for Doppler-Heatmap up and running, you might be wondering what all you can do with it from a user perspective. Here is a guide to some of the features you can play with on the webpage. 
 
 ## Map
@@ -20,15 +22,26 @@ At the bottom of the page, there are two date selection widgets. The left date s
 If the same date is selected in both widgets, historical playback will occur for just that day. If there is a range of days within the two dates selected, playback will occur for each day in the range selected. The user must click "Play" to begin playing back data. 
 
 Once a date range is submitted by clicking on the "Play" button, the map will begin to display data hour-by-hour for each day in the range. At any time the user can click "Cancel" and playback will stop. 
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/calendar.png)
+
+
 
 
 ## Clock
 
+
 On the top right of the Heatmap page, the clock widget displays the current time for the users location. To the right and left of the clock, the user can toggle between Live and Historical Mode by clicking the respective buttons. While in playback mode, the clock pauses. If a playback for previous days is in session, the clock will update hour-by-hour as respective data is displayed.
 
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/clock.png)
 ## Settings
 
-Clicking on the toggle button in the top left corner of the page opens a sidebar with several options. The sidebar is only available in "Live Mode." Settings **must be chosen** before going into "Historical Mode."
+Clicking on the toggle button in the top left corner of the page opens a sidebar with several options.
+
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/icon.png)
+
+The sidebar is only available in "Live Mode." Settings **must be chosen** before going into "Historical Mode."
+
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/settings.png)
 
 ### Select Event Filters
 
