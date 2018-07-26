@@ -37,11 +37,11 @@ On the top right of the Heatmap page, the clock widget displays the current time
 
 Clicking on the toggle button in the top left corner of the page opens a sidebar with several options.
 
-![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/icon.png)
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/set.png)
 
 The sidebar is only available in "Live Mode." Settings **must be chosen** before going into "Historical Mode."
 
-![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/settings.png)
+![](https://github.com/acstech/doppler-frontend/blob/ben/images/images/bar.png)
 
 ### Select Event Filters
 
