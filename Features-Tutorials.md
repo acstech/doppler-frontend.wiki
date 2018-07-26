@@ -48,6 +48,5 @@ update the map with a new configuration.
 
 The refresh rate slider adjusts the rate at which the map displays new data activity. For example, a 
 refresh rate of "10" will update the map every 10 seconds with every data point loaded from the last 10  
-seconds. If the refresh rate is greater than the decay rate, nothing will ever appear on the map! The user 
-must click the "Submit" button to update the map with a new configuration. 
+seconds. The user must click the "Submit" button to update the map with a new configuration. 
 
